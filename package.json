@@ -25,7 +25,7 @@
     "lint:web": "oxlint --react-plugin --jsx-a11y-plugin --nextjs-plugin --deny-warnings -A jsx-a11y/prefer-tag-over-role -A unicorn/prefer-string-starts-ends-with -A unicorn/no-useless-fallback-in-spread -D react-hooks/rules-of-hooks -D react-hooks/exhaustive-deps --ignore-pattern dist --ignore-pattern .next ."
   },
   "dependencies": {
-    "@dnb/eufemia": "^11.16.1",
+    "@dnb/eufemia": "^11.21.0",
     "pdfjs-dist": "6.5.438",
     "react": "^19.2.8",
     "react-dom": "^19.2.8"
